@@ -1,5 +1,36 @@
 .App {
   text-align: center;
+  
+}
+.cat{
+  background-color: grey;
+  height: 100px;
+  width: 100px;
+  
+}
+.para{
+  margin-top: 30px;
+}
+.bottom{
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.middle{
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+.bind{
+  display: flex;
+}
+.banner{
+background-color: lightblue;
+}
+.image{
+  height: 200px;
+  width: 200px;
 }
 
 .App-logo {
